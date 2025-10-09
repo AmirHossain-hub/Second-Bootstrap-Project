@@ -1,6 +1,6 @@
 # 🌐 Project Name: Responsive-Bootstrap-Layout
 
-A modern, responsive web page layout built using **HTML5**, **CSS3**, and **Bootstrap 5**.
+A modern, responsive web page layout built using **HTML5**, and **Bootstrap 5**.
 
 ## 🧩 Features
 - Fully **responsive** design (desktop, tablet, mobile)
